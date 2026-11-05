@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-11-25",
+    "text": "A coalition called Protect Not Surveil has launched <b>Digital Borders Exposed</b>, an interactive tool documenting the European Union's digital surveillance systems deployed at borders.",
+    "tag": "SURVEILLANCE",
+    "source_name": "Access Now",
+    "source_url": "https://www.accessnow.org/event/digital-borders-exposed/"
+  },
+  {
+    "date": "2026-11-05",
+    "text": "Hong Kong's High Court has sentenced pro-democracy activist Joshua Wong to 10 years under the Beijing-imposed <b>National Security Law</b>, his second sentencing under legislation that human rights organizations say has been used to systematically suppress political dissent and disband opposition groups since 2020.",
+    "tag": "CENSORSHIP",
+    "source_name": "Freedom House",
+    "source_url": "https://freedomhouse.org/article/hong-kong-human-rights-organizations-condemn-unjust-sentencing-joshua-wong"
+  },
+  {
+    "date": "2026-11-03",
+    "text": "Freedom House reports that Nicaragua's Ortega-Murillo regime has shuttered thousands of independent media outlets and civil society organizations while <b>exporting surveillance and intimidation tactics</b> to target dissidents in neighboring Costa Rica.",
+    "tag": "CENSORSHIP",
+    "source_name": "Freedom House",
+    "source_url": "https://freedomhouse.org/event/nicaraguas-future-repression-resistance-and-hope"
+  },
+  {
     "date": "2026-10-28",
     "text": "An Egyptian court has convicted journalist Lina Attalah and ordered the closure of independent news outlet <b>Mada Masr</b>, drawing condemnation from the Committee to Protect Journalists over the use of judicial proceedings to shut down press operations.",
     "tag": "CENSORSHIP",

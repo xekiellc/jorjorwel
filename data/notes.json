@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-01",
+    "text": "Researchers from Access Now, Citizen Lab, and FixProject documented a phishing campaign that delivered novel Windows malware called Protopterus to <b>family members and colleagues of imprisoned Azerbaijani dissidents</b>, enabling covert surveillance of civil society targets.",
+    "tag": "SURVEILLANCE",
+    "source_name": "Access Now",
+    "source_url": "https://www.accessnow.org/publication/azerbaijan-malware-tech-report/"
+  },
+  {
+    "date": "2026-12-01",
+    "text": "Researchers from Access Now, Citizen Lab, and FixProject found that attackers used phishing emails to deploy <b>novel Windows spyware</b> against family members and colleagues of imprisoned Azerbaijani dissidents.",
+    "tag": "SURVEILLANCE",
+    "source_name": "Access Now",
+    "source_url": "https://www.accessnow.org/azerbaijan-malware/?pk_campaign=feed&#038;pk_kwd=azerbaijan-malware"
+  },
+  {
+    "date": "2026-12-01",
+    "text": "Researchers at Access Now and the Citizen Lab have identified a new Windows malware strain called Protopterus being used to <b>surveil the families and colleagues of Azerbaijani political prisoners</b>.",
+    "tag": "SURVEILLANCE",
+    "source_name": "Access Now",
+    "source_url": "https://www.accessnow.org/press-release/protopterus-new-windows-malware-targets-azerbaijan/"
+  },
+  {
     "date": "2026-11-12",
     "text": "Freedom House's policy brief documents how Iranian authorities shut down internet access during mass protests to suppress communication and conceal state violence, while simultaneously pressuring international bodies to restrict <b>satellite internet services</b> under the banner of \"digital sovereignty.\"",
     "tag": "CENSORSHIP",

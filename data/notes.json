@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-10",
+    "text": "With representatives from China, Saudi Arabia, Russia, and Turkey expected at the 2026 G20 Summit in Miami, Freedom House warns the event will test U.S. capacity to prevent <b>transnational repression</b> — foreign government harassment, surveillance, and intimidation of diaspora communities on American soil.",
+    "tag": "SURVEILLANCE",
+    "source_name": "Freedom House",
+    "source_url": "https://freedomhouse.org/article/g20-summit-will-test-efforts-counter-transnational-repression-us-soil"
+  },
+  {
+    "date": "2026-12-10",
+    "text": "Freedom House reports that Apple sent threat notifications to users in 99 countries — including journalists and documentary filmmakers — warning of <b>commercial spyware targeting</b> individuals specifically because of their identities or work, a tool Freedom House says authoritarian regimes are increasingly using against human rights defenders.",
+    "tag": "SURVEILLANCE",
+    "source_name": "Freedom House",
+    "source_url": "https://freedomhouse.org/article/ai-helping-autocrats-spy-human-rights-defenders-how-protect-them"
+  },
+  {
     "date": "2026-12-01",
     "text": "Researchers from Access Now, Citizen Lab, and FixProject documented a phishing campaign that delivered novel Windows malware called Protopterus to <b>family members and colleagues of imprisoned Azerbaijani dissidents</b>, enabling covert surveillance of civil society targets.",
     "tag": "SURVEILLANCE",

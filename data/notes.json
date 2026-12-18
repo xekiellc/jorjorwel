@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-15",
+    "text": "A new analysis details how <b>CALEA-mandated backdoors</b> and decades-old Signaling System 7 vulnerabilities were exploited in the Salt Typhoon breach of U.S. telecommunications infrastructure, illustrating how lawful-intercept requirements can create structural security weaknesses accessible to outside actors.",
+    "tag": "SURVEILLANCE",
+    "source_name": "EPIC",
+    "source_url": "https://epic.org/trust-but-dont-verify/"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Freedom House documents how the Cuban government has deployed intimidation, surveillance, and smear campaigns against dissidents, journalists, and activists living outside Cuba, including incidents at the United Nations. <b>Transnational repression</b> of this kind — states tracking and harassing citizens abroad — echoes the telescreens and informant networks in Orwell's 1984, where no distance guarantees safety from a watchful regime.",
+    "tag": "SURVEILLANCE",
+    "source_name": "Freedom House",
+    "source_url": "https://freedomhouse.org/article/long-arm-cuban-dictatorship-orlando-gutierrez-boronat-repression-without-borders"
+  },
+  {
+    "date": "2026-12-17",
+    "text": "Chess champion and Kremlin critic Garry Kasparov withdrew from in-person participation at the Berlin Freedom Conference in November, citing an alleged Russian assassination plot and warning that his presence could endanger others — an episode Freedom House describes as a reminder that <b>transnational repression</b> continues to threaten dissidents even within Europe.",
+    "tag": "SURVEILLANCE",
+    "source_name": "Freedom House",
+    "source_url": "https://freedomhouse.org/article/tnr-watch-transnational-repression-agenda-berlin"
+  },
+  {
     "date": "2026-12-10",
     "text": "With representatives from China, Saudi Arabia, Russia, and Turkey expected at the 2026 G20 Summit in Miami, Freedom House warns the event will test U.S. capacity to prevent <b>transnational repression</b> — foreign government harassment, surveillance, and intimidation of diaspora communities on American soil.",
     "tag": "SURVEILLANCE",

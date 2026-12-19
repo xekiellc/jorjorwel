@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-17",
+    "text": "The Electronic Privacy Information Center filed 12 amicus briefs in nine U.S. appellate courts challenging the Department of Justice's demands for state voter roll data, arguing the collection is unlawful and risks creating <b>centralized national databanks of personal voter information</b>.",
+    "tag": "DATA",
+    "source_name": "EPIC",
+    "source_url": "https://epic.org/epic-filed-12-amicus-briefs-in-2026-pushing-back-on-dojs-illegal-voter-data-demands/"
+  },
+  {
     "date": "2026-12-15",
     "text": "A new analysis details how <b>CALEA-mandated backdoors</b> and decades-old Signaling System 7 vulnerabilities were exploited in the Salt Typhoon breach of U.S. telecommunications infrastructure, illustrating how lawful-intercept requirements can create structural security weaknesses accessible to outside actors.",
     "tag": "SURVEILLANCE",

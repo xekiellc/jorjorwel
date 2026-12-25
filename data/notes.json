@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-23",
+    "text": "The ODNI released heavily redacted FISA Section 702 court opinions and related targeting and minimization procedures on December 21, 2026, <b>months after the statutory deadline</b> for public disclosure.",
+    "tag": "SURVEILLANCE",
+    "source_name": "EPIC",
+    "source_url": "https://epic.org/odni-releases-fisa-section-702-opinions-and-procedures-months-after-the-statutory-deadline/"
+  },
+  {
     "date": "2026-12-17",
     "text": "The Electronic Privacy Information Center filed 12 amicus briefs in nine U.S. appellate courts challenging the Department of Justice's demands for state voter roll data, arguing the collection is unlawful and risks creating <b>centralized national databanks of personal voter information</b>.",
     "tag": "DATA",
